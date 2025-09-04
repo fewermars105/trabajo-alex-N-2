@@ -1,0 +1,198 @@
+
+
+/* parte ofertas de la semana */
+
+.parrafoUno p{
+    color: green;
+}
+
+.parrafoDos p{
+    color: green;
+}
+
+.parrafoTres p{
+    color: green;
+}
+
+.parrafoCuatro p{
+    color: green;
+}
+
+.g502x-tecno {
+    width: 6.25rem;
+    height: 9.375rem;
+    height: 100%;
+}
+
+.gprox-tecno {
+    width: 0rem;
+    height: 0rem;
+    height: 5%;
+}
+
+.viperpro-tecno {
+    width: 9.375rem;
+    height: 9.375rem;
+    height: 100%;
+}
+
+.blackwidow-tecno {
+    width: 12.5rem;
+    height: 7.5rem;
+    height: 100%;
+}
+
+.section-principal {
+    background-color: lightgrey;
+    width: 12.5rem;
+    height: 18.75rem;
+    padding: 10px 8px 10px 8px;
+    border-radius: 45px;
+    margin: 20px;
+}
+
+.section-principaldos {
+    background-color: lightgrey;
+    width: 12.5rem;
+    height: 18.75rem;
+    padding: 10px 8px 10px 8px;
+    border-radius: 45px;
+    margin: 20px;
+}
+
+.section-principaltres {
+    background-color: lightgrey;
+    width: 12.5rem;
+    height: 18.75rem;
+    padding: 10px 8px 10px 8px;
+    border-radius: 45px;
+    margin: 20px;
+}
+
+.section-principalcuatro {
+    background-color: lightgrey;
+    width: 12.5rem;
+    height: 18.75rem;
+    padding: 10px 8px 10px 8px;
+    border-radius: 45px;
+    margin: 20px;
+}
+
+.section-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* parte inicio*/
+
+.header{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background-color: blueviolet;
+    position: sticky;
+    top: 0%;
+}
+
+.aplicaciones {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    background-color: blueviolet;
+    position: sticky;
+    top: 0%;
+}
+
+.logo-tecnoplug {
+    width: 3.125rem;
+    height: 3.125rem;
+    margin: .625rem;
+}
+
+.whatsapp img{
+    width: 2.1875rem;
+    height: 2.1875rem;
+}
+
+.instagram img{
+    width: 2.1875rem;
+    height: 2.1875rem;
+}
+
+.facebook img{
+    width: 2.1875rem;
+    height: 2.1875rem;
+}
+
+.navegacion {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.875rem;
+    width: 85%;
+}
+
+.navegacion li a{
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+    width: 100%;
+}
+
+.boton{
+    justify-content: flex-end;
+    display: flex;
+    flex-wrap: nowrap;
+    width: 71.875rem;
+}
+
+.boton button{
+    padding: 10px 20px;
+    border-color: black;
+    border-radius: 1.25rem;
+    margin-top: -1.0625rem;
+    display: flex;
+    justify-content: end;
+}
+
+.banner{
+    width: 100%;
+    height: 18.75rem;
+    background-image: url("../assets/GAMING.jpg");
+    background-size: cover;
+}
+
+.grid p{
+    width: 50rem;
+    height: 50rem;
+}
+
+.navegacion a:nth-child(1){
+    color: white;
+}
+
+.navegacion li a:hover{
+    color: rgb(201, 200, 200);
+    text-decoration: underline;
+    text-shadow: 1px 1px 4px rgb(253, 154, 229);
+}
+
+@media(max-width:1024px){
+    .aplicaciones{
+        display: flex;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+}
+
+.navegacion li a{
+    display: flex;
+    width: 100%;
+    padding: 0%;
+}
+
+}
